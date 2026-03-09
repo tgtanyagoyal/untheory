@@ -1,0 +1,30 @@
+<svg width="65" height="64" viewBox="0 0 65 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.56" filter="url(#filter0_f_5447_2948)">
+<rect x="12.666" y="12" width="40" height="40" rx="4" fill="url(#paint0_linear_5447_2948)" fill-opacity="0.24"/>
+<rect x="13.416" y="12.75" width="38.5" height="38.5" rx="3.25" stroke="url(#paint1_linear_5447_2948)" stroke-width="1.5"/>
+</g>
+<rect x="13.166" y="12.5" width="39" height="39" rx="3.5" stroke="url(#paint2_linear_5447_2948)"/>
+<defs>
+<filter id="filter0_f_5447_2948" x="0.866015" y="0.2" width="63.6" height="63.6" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="5.9" result="effect1_foregroundBlur_5447_2948"/>
+</filter>
+<linearGradient id="paint0_linear_5447_2948" x1="56.7569" y1="12" x2="31.3024" y2="37.9091" gradientUnits="userSpaceOnUse">
+<stop offset="0.341644" stop-color="#32B5FF"/>
+<stop offset="0.659594" stop-color="#58FF29"/>
+<stop offset="1" stop-color="#58FF29" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_5447_2948" x1="56.7569" y1="12" x2="31.3024" y2="37.9091" gradientUnits="userSpaceOnUse">
+<stop offset="0.341644" stop-color="#32B5FF"/>
+<stop offset="0.659594" stop-color="#58FF29"/>
+<stop offset="1" stop-color="#58FF29" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint2_linear_5447_2948" x1="72.166" y1="1" x2="16.166" y2="33" gradientUnits="userSpaceOnUse">
+<stop offset="0.354838" stop-color="#32B5FF"/>
+<stop offset="0.535955" stop-color="#40D1B0"/>
+<stop offset="0.707774" stop-color="#58FF29"/>
+<stop offset="1" stop-color="#58FF29" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>
